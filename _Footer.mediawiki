@@ -1,1 +1,2 @@
 For further assistance or questions, feel free to reach out to the community or open an issue on the [GitHub repository](https://github.com/skunkworksza/credly).
+
