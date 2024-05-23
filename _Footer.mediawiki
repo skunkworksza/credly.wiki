@@ -1,2 +1,8 @@
+**Disclaimer:** This tutorial is for educational purposes only. Ensure you follow best practices for handling and storing sensitive data like API tokens.
+
 For further assistance or questions, feel free to reach out to the community or open an issue on the [GitHub repository](https://github.com/skunkworksza/credly).
 
+Connect with us on social media:
+- [Twitter](https://twitter.com/skunkworksza)
+- [LinkedIn](https://www.linkedin.com/company/skunkworksza)
+- [Facebook](https://www.facebook.com/skunkworksza)
