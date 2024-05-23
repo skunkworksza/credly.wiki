@@ -1,7 +1,3 @@
-Sure! Here is the updated tutorial with design elements to match IBM, Credly, and SkunkworksZA, including tables for better presentation and example badges:
-
----
-
 ## Fetching and Displaying IBM Badges from Credly
 
 ### Introduction
